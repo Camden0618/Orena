@@ -1,0 +1,72 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# build output
+/.next/
+/out/
+/build/
+/dist/
+
+# production
+/.vercel
+/.turbo
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# macOS / editor junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# coverage / test artifacts
+/coverage/
+/playwright-report/
+/test-results/
+
+# local databases / temp files
+*.sqlite
+*.sqlite3
+*.db
+*.tmp
+*.temp
+
+# uploads / generated sample data
+/uploads/
+/tmp/
+/temp/
+
+# Supabase local
+.supabase/
+
+# misc
+*.pem
